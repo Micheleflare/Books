@@ -14,8 +14,8 @@ SO THAT I can keep a list of books to purchase
 Clone the repository:
 
 
-git clone https://github.com/your-username/book-search-engine.git
-cd book-search-engine
+git clone https://github.com/Micheleflare/Books.git
+cd Books
 
 Install dependencies:
 
